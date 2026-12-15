@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+venv/
+
+# Personal config, session cookies & runtime data (NEVER commit these!)
+config.json
+.env
+browser_profile/
+accounts/
+data/
+logs/
+liked_posts*.json
+
+# Backups & OS files
+*.bak
+.DS_Store
+Thumbs.db

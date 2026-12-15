@@ -1,0 +1,65 @@
+{
+  "browser": {
+    "channel": "auto",
+    "executablePath": "",
+    "headless": false,
+    "profileDir": "browser_profile"
+  },
+  "activityMode": {
+    "batchSize": 50,
+    "sortOldestFirst": true,
+    "clickDelayMs": {
+      "min": 200,
+      "max": 450
+    },
+    "batchDelaySec": {
+      "min": 10,
+      "max": 15
+    },
+    "emptyRetries": 3
+  },
+  "jsonMode": {
+    "inputPath": "liked_posts.json",
+    "delaySec": {
+      "min": 15,
+      "max": 35
+    },
+    "maxRetries": 3,
+    "retryDelaySec": 60
+  },
+  "safety": {
+    "dailyLimit": 0,
+    "waitUntilNextDayOnLimit": true,
+    "periodicBreak": {
+      "everyBatches": 5,
+      "minMinutes": 1.5,
+      "maxMinutes": 3
+    },
+    "rateLimitCooldown": {
+      "initialMinutes": 15,
+      "maxMinutes": 90,
+      "multiplier": 2
+    }
+  },
+  "notifications": {
+    "enabled": false,
+    "intervalMinutes": 60,
+    "notifyOnComplete": true,
+    "notifyOnChallenge": true,
+    "email": {
+      "enabled": false,
+      "service": "gmail",
+      "host": "",
+      "port": 465,
+      "secure": true,
+      "user": "",
+      "pass": "",
+      "to": ""
+    },
+    "whatsapp": {
+      "enabled": false,
+      "phone": "",
+      "apiKey": ""
+    }
+  }
+}

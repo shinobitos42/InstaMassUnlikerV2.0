@@ -1,0 +1,30 @@
+{
+  "name": "insta-mass-unliker",
+  "version": "2.0.0",
+  "description": "Open-source, resilient Instagram bulk unlike tool powered by Node.js and Playwright (modernized fork of TahaGorme/InstaMassUnliker).",
+  "type": "module",
+  "main": "src/index.js",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "instagram",
+    "unlike",
+    "mass-unlike",
+    "playwright",
+    "automation",
+    "privacy",
+    "digital-footprint"
+  ],
+  "scripts": {
+    "start": "node src/index.js",
+    "activity": "node src/index.js --mode=activity",
+    "json": "node src/index.js --mode=json",
+    "test": "node --test test/core.test.js"
+  },
+  "dependencies": {
+    "nodemailer": "^7.0.10",
+    "playwright-core": "^1.52.0"
+  }
+}
